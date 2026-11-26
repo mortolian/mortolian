@@ -1,6 +1,5 @@
 # Hi, I’m Gideon a.k.a. Mortolian
-
-Senior DevOps / Platform Architect focused on building **reliable, scalable systems** that support real businesses and real teams.
+DevOps / Technology Architect focused on building **reliable, scalable systems** that support real businesses and real teams.
 
 My open-source work reflects how I design, automate, and maintain production systems — with clarity, pragmatism, and long-term operability in mind.
 
